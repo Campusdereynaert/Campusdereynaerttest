@@ -1,0 +1,32 @@
+{
+  "titel": "Wie is wie?",
+  "directie": [
+    {
+      "naam": "Kristof Lannoo",
+      "functie": "Directeur",
+      "foto": "images/team-kristof-lannoo.jpg"
+    },
+    {
+      "naam": "Celine D'huyvetter",
+      "functie": "Coördinator Park Uniek",
+      "foto": "images/team-celine-dhuyvetter.jpg"
+    }
+  ],
+  "graden": [
+    {
+      "naam": "Ilse Marijsse",
+      "functie": "Graadscoördinator 1ste graad",
+      "foto": "images/team-ilse-marijsse.jpg"
+    },
+    {
+      "naam": "Jens Amelinck",
+      "functie": "Graadscoördinator 2de graad",
+      "foto": "images/team-jens-amelinck.jpg"
+    },
+    {
+      "naam": "Mohan Thielen",
+      "functie": "Graadscoördinator 3de graad",
+      "foto": "images/team-mohan-thielen.jpg"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "s01": {
+    "t01": "Park Uniek",
+    "t02": "Praktisch"
+  },
+  "s02": {
+    "t01": "Praktisch",
+    "t02": "Waar vind je ons?",
+    "t03": "<strong>Park Uniek, GO! Campus de Reynaert</strong><br/>Wittestraat 48<br/>8700 Tielt",
+    "t04": "Bekijk op de kaart",
+    "l01": "https://www.google.com/maps/search/?api=1&query=Wittestraat+48+8700+Tielt",
+    "t05": "Info over bus, trein, fiets en auto volgt.",
+    "t06": "Schooluren",
+    "t07": "De lesuren en het uurrooster volgen.",
+    "t08": "Schoolkalender 2026-2027",
+    "t09": "Alle vakanties en vrije dagen vind je in de schoolkalender.",
+    "t10": "Naar de schoolkalender",
+    "t11": "Parknieuws",
+    "t12": "Lees wat er onlangs gebeurde op Park Uniek.",
+    "t13": "Lees het Parknieuws",
+    "t14": "Boekenlijsten",
+    "t15": "Welke boeken heb je nodig? Je vindt de lijsten per jaar.",
+    "t16": "Naar de boekenlijsten",
+    "t17": "Smartschool",
+    "t18": "Inloggen op het leerplatform van de school.",
+    "t19": "Naar Smartschool"
+  },
+  "s03": {
+    "t01": "Dit interesseert je misschien ook",
+    "t02": "Kom kijken",
+    "t03": "Infomoment of rondleiding.",
+    "t04": "Bekijk",
+    "t05": "Contact",
+    "t06": "Stel je vraag.",
+    "t07": "Bekijk",
+    "t08": "Onze aanpak",
+    "t09": "De zes principes van Park Uniek.",
+    "t10": "Bekijk"
+  }
+}

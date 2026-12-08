@@ -1,0 +1,36 @@
+{
+  "titel": "Een beetje hulp nodig?",
+  "slot": "Hier zorgt een team voor jou!",
+  "k1": {
+    "titel": "Klastitularis",
+    "tekst": "Tijdens Ready Set Go (1ste graad) of het klassenuurtje (2de en 3de graad) kan je al je vragen stellen over leren en studeren, over wat leeft in de klasgroep, over uitstappen en activiteiten. Je kan je klastitularis ook om een persoonlijk gesprek vragen."
+  },
+  "k2": {
+    "titel": "Leerlingenbegeleiding",
+    "tekst": "Voor een probleem, groot of klein, moet je bij mevr. Vermote of mr. Halfmaerten zijn.",
+    "foto1": "images/begeleiding-vermote.jpg",
+    "foto2": "images/begeleiding-halfmaerten.jpg"
+  },
+  "k3": {
+    "titel": "Openleerklas",
+    "tekst": "Leren plannen, begeleiding op maat, extra uitleg of extra uitdaging? In de 1ste graad staan mevr. Marijsse en mevr. Declerck klaar om je te helpen.",
+    "foto1": "images/begeleiding-openleerklas1.jpg",
+    "foto2": "images/begeleiding-openleerklas2.jpg"
+  },
+  "k4": {
+    "titel": "Taaldokter",
+    "tekst": "Bij mevr. Inghelbrecht kan je terecht met je schrijftaak, presentatieopdracht, OC of GIP.",
+    "foto1": "images/begeleiding-taaldokter.jpg"
+  },
+  "k5": {
+    "titel": "ICT-dokter",
+    "tekst": "Bij mr. Rosseeuw en mr. Vereecke kan je terecht met al je pc-problemen.",
+    "foto1": "images/begeleiding-ict1.jpg",
+    "foto2": "images/begeleiding-ict2.jpg"
+  },
+  "k6": {
+    "titel": "SOHO",
+    "tekst": "Wat zijn je plannen na het secundair onderwijs? Wil je verder studeren, zoek je de arbeidsmarkt op of ...? Mevr. Platteeuw ondersteunt je bij je studie- of beroepskeuze.",
+    "foto1": "images/begeleiding-soho.jpg"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "titel": "Waarvoor staat het GO!?",
+  "logo": "images/logo-go-onderwijs.png",
+  "ondertitel": "Een open school, waar iedereen welkom is!",
+  "vraag": "GO! staat voor het officieel onderwijs. Maar wat betekent dat nu eigenlijk voor jou en je kind?",
+  "tekst1": "Bij GO! geloven we dat elk kind recht heeft op kwaliteitsvol onderwijs, ongeacht zijn of haar achtergrond, thuissituatie, afkomst of overtuiging. Iedereen is welkom en iedereen krijgt de kans om zichzelf te zijn en zich volop te ontwikkelen.",
+  "tekst2": "We zijn een open school waar respect, verdraagzaamheid en gelijke kansen centraal staan. Verschillen zien we niet als een hindernis, maar als een verrijking. Want kinderen leren niet alleen uit boeken, maar ook van en met elkaar.",
+  "punten_titel": "Wat betekent dat voor jouw kind?",
+  "punten": [
+    {
+      "titel": "Iedereen is welkom",
+      "tekst": "Of je gezin nu gelovig, niet-gelovig of andersgelovig is: jouw kind is welkom bij ons. We maken geen onderscheid op basis van achtergrond, afkomst, levensbeschouwing of overtuiging. Elk kind verdient dezelfde kansen en hetzelfde respect."
+    },
+    {
+      "titel": "Ruimte voor ieders overtuiging",
+      "tekst": "Binnen het GO! krijgt elk kind de mogelijkheid om een levensbeschouwing te kiezen. Ouders kunnen kiezen uit de erkende godsdiensten of niet-confessionele zedenleer. We respecteren ieders keuze en leren kinderen respectvol omgaan met verschillende overtuigingen."
+    },
+    {
+      "titel": "Leren samenleven met verschillen",
+      "tekst": "In onze school komen kinderen met verschillende achtergronden en ideeën samen. We leren hen luisteren naar elkaar, vragen stellen, hun eigen mening vormen en respect tonen voor mensen die anders denken of leven."
+    },
+    {
+      "titel": "Je kind mag zichzelf zijn",
+      "tekst": "We vinden het belangrijk dat elk kind zich veilig en aanvaard voelt. Je kind hoeft zich niet anders voor te doen om erbij te horen. We geven ruimte aan eigenheid, talenten, interesses en persoonlijkheid."
+    },
+    {
+      "titel": "Kritisch leren denken",
+      "tekst": "We moedigen kinderen aan om nieuwsgierig te zijn, zelf na te denken en een eigen mening te ontwikkelen. We leren hen niet wat ze moeten denken, maar hoe ze op een respectvolle en kritische manier kunnen nadenken over de wereld rondom hen."
+    }
+  ],
+  "samen_titel": "Samen maken we het verschil",
+  "samen1": "Een GO!-school is meer dan een plek waar kinderen leren lezen, schrijven en rekenen. Het is een plek waar ze leren samenleven, respectvol omgaan met elkaar en ontdekken dat iedereen ertoe doet.",
+  "samen2": "Want bij GO! geloven we dat elk kind telt. En dat iedereen de ruimte verdient om te groeien, zichzelf te zijn en zijn eigen toekomst vorm te geven.",
+  "slot": "GO! Een school voor iedereen. Een plek waar iedereen meetelt!"
+}

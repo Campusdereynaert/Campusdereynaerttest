@@ -1,0 +1,31 @@
+{
+  "s01": {
+    "t01": "Salto Humano",
+    "t02": "Inschrijven"
+  },
+  "s02": {
+    "t01": "Voorinschrijven",
+    "t02": "Schooljaar 2027-2028. De data volgen in <span class=\"todo\" style=\"color:#F8C77C\">[maand invullen]</span>. Laat je e-mailadres achter in de nieuwsbrief en je hoort het als eerste.",
+    "t03": "Kom kijken op de opendeurdag van 2 mei 2027 of loop een dag mee.",
+    "t04": "Voorinschrijving: <span class=\"todo\" style=\"color:#F8C77C\">data volgen in [maand].</span>",
+    "t05": "Vaste inschrijving: <span class=\"todo\" style=\"color:#F8C77C\">datum volgt.</span>",
+    "t06": "Houd me op de hoogte",
+    "t07": "Vraag meer info",
+    "t08": "Blijf op de hoogte",
+    "t09": "Schrijf je in op onze nieuwsbrief voor de opendeurdag en nieuws uit de school.",
+    "t10": "E-mailadres",
+    "t11": "Inschrijven op de nieuwsbrief"
+  },
+  "s03": {
+    "t01": "Dit interesseert je misschien ook",
+    "t02": "Studieaanbod",
+    "t03": "Alle richtingen, van 1A tot het 7e jaar.",
+    "t04": "Bekijk",
+    "t05": "Praktisch",
+    "t06": "Schooluren, kalender en bereikbaarheid.",
+    "t07": "Bekijk",
+    "t08": "Contact",
+    "t09": "Stel je vraag of plan een bezoek.",
+    "t10": "Bekijk"
+  }
+}

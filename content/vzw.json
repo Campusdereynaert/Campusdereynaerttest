@@ -1,0 +1,39 @@
+{
+  "titel": "VZW de Reynaert",
+  "logo": "images/logo-vzw-de-reynaert.png",
+  "intro": "Voor elk wat wils tijdens onze jaarlijkse quiz, barbecue en Italian Night! Laat zien dat jij de slimste van de school bent, word bediend door je favoriete leerkracht of spreek af met je (oud-)klasgenoten en/of familie. Kortom, geniet samen met ons van een gezellige avond op onze school!",
+  "slot": "Samen steunen we zo alle leerlingen van Salto Humano.",
+  "kalender_titel": "Activiteitenkalender",
+  "activiteiten": [
+    {
+      "datum": "2026-11-13",
+      "titel": "Quiz",
+      "icoon": "images/vzw-quiz.jpg"
+    },
+    {
+      "datum": "2027-01-15",
+      "titel": "Nieuwjaarsreceptie & WinterBBQ",
+      "icoon": "images/vzw-receptie.jpg"
+    },
+    {
+      "datum": "2027-02-19",
+      "titel": "Pastaparty",
+      "icoon": "images/vzw-pasta.jpg"
+    },
+    {
+      "datum": "2027-02-19",
+      "titel": "Afterwork",
+      "icoon": "images/vzw-afterwork.jpg"
+    }
+  ],
+  "steun_titel": "Financiële steun",
+  "steun": [
+    "Aankoop van televisies",
+    "Steun voor leerlingen bij hun GWP",
+    "Cadeaus voor SODA",
+    "Cadeaus voor de proclamatie",
+    "Steun aan Rode Neuzen Dag",
+    "Aankoop van sportmateriaal",
+    "Aankoop van schoolborden"
+  ]
+}

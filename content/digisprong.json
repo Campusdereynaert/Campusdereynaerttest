@@ -1,0 +1,81 @@
+{
+  "titel": "Digisprong",
+  "intro": "Op onze school wordt er van elke leerling verwacht dat hij/zij een persoonlijk ICT-toestel ter beschikking heeft, zowel tijdens de les als thuis.",
+  "secties": [
+    {
+      "titel": "Leerjaren 1 t.e.m. 4: chromebook",
+      "intro": "Voor leerjaren 1 t.e.m. 4 verwachten we dat dit een chromebook is. De mogelijkheden zijn:",
+      "kaarten": [
+        {
+          "titel": "Huren via school",
+          "prijs": "€ 8/maand (€ 80/schooljaar) + € 70 waarborg (eenmalig bij het begin van het schooljaar)",
+          "tekst": "In het 1e jaar dient eveneens een stevige hoes aangekocht te worden (max. € 30) om de chromebook te beschermen. Deze hoes is eigendom van de leerling en dient ook de volgende jaren.\nIn het 2e, 3e of 4e jaar is een nieuwe hoes niet verplicht. Indien de leerling geen eigen hoes heeft, voorziet de school een (reeds gebruikte) hoes.\nOp het einde van het schooljaar dient het toestel inclusief lader in goede staat te worden teruggegeven. De waarborg wordt op dat moment afgetrokken van de laatste factuur van het schooljaar.\nOm schade te voorkomen is het verplicht de chromebook altijd in een geschikte hoes te bewaren, vervoeren en gebruiken."
+        },
+        {
+          "titel": "Eigen chromebook",
+          "prijs": "",
+          "tekst": "Op voorwaarde dat we het toestel inschrijven in het beheer van school (o.a. om digitale evaluaties en examens mogelijk te maken). Daarvoor moet het toestel volledig gewist worden en kan er enkel nog met je Google account van school ingelogd worden.\nBij het verlaten van de school wordt het toestel weer uit het beheer van school gehaald."
+        }
+      ],
+      "afbeelding": "images/digisprong-chromebook.png",
+      "alt": "Een chromebook"
+    },
+    {
+      "titel": "Leerjaren 5 t.e.m. 7: laptop",
+      "intro": "Voor leerjaren 5 t.e.m. 7 wordt een volwaardige laptop (Windows of Mac) verwacht die aangepast is aan de noden van de studierichting (zie de systeemeisen). De mogelijkheden zijn:",
+      "kaarten": [
+        {
+          "titel": "Huren via school",
+          "prijs": "€ 8/maand (€ 80/schooljaar) + € 150 waarborg (eenmalig bij het begin van het schooljaar)",
+          "tekst": "In het vijfde jaar (of bij de start van de leerling op school) dient een hoes te worden aangekocht (max. € 20) om de laptop te beschermen bij het vervoeren. De hoes is eigendom van de leerling.\nOp het einde van het schooljaar worden laptop en lader in goede staat ingediend op school. De waarborg wordt dan afgetrokken van de laatste factuur van het schooljaar.\nHet toestel wordt beheerd door school. Er kan enkel met een schoolaccount ingelogd worden."
+        },
+        {
+          "titel": "Een eigen laptop",
+          "prijs": "",
+          "tekst": "Er wordt verwacht dat er bepaalde software (o.a. Office, examensoftware, tekenprogramma's...) geïnstalleerd wordt.\nLicenties voor deze software worden telkens door school voorzien.\nHet toestel wordt NIET beheerd door school."
+        }
+      ],
+      "afbeelding": "images/digisprong-laptop.png",
+      "alt": "Een Windows-laptop"
+    },
+    {
+      "titel": "Systeemeisen laptops",
+      "intro": "",
+      "kaarten": [
+        {
+          "titel": "Doorstroom, dubbele finaliteit of arbeidsmarkt (zachte sector)",
+          "prijs": "",
+          "tekst": "- Processor: Intel Core i3 (of hoger) of AMD Ryzen 3 (of hoger). Voor wiskundige richtingen is Intel Core i5 of AMD Ryzen 5 aangeraden.\n- RAM-geheugen: 8GB of meer\n- Opslag: 128GB of meer\n- Grafische kaart: niet van belang\n- Wifi\n- Besturingssysteem: Microsoft Windows 11\nApple macOS is toegestaan, maar vermoedelijk kan deze niet alle software draaien die voor richtingen doorstroom & bedrijfsorganisatie vereist is.\nNumeriek toetsenbord is een meerwaarde voor wiskundige richtingen of de richting bedrijfsorganisatie."
+        },
+        {
+          "titel": "Arbeidsmarkt (harde sector)",
+          "prijs": "",
+          "tekst": "- Processor: Intel Core i5 (of hoger) of AMD Ryzen 5 (of hoger)\n- RAM-geheugen: 8GB als absoluut minimum, 16GB is veiliger\n- Opslag: 256GB of meer\n- Grafische kaart: AMD Radeon of nVidia GeForce met 2GB geheugen\n- Wifi\n- Besturingssysteem: Microsoft Windows 11"
+        }
+      ]
+    },
+    {
+      "titel": "Wat bij schade of defecten?",
+      "intro": "",
+      "kaarten": [
+        {
+          "titel": "Gehuurd van school",
+          "prijs": "",
+          "tekst": "- Defecten zonder aantoonbare reden worden onder garantie opgelost.\n- Bij herhaaldelijke gebruikersschade, opzettelijke schade (zoals vandalisme), schade door onzorgvuldig gebruik (zoals het niet transporteren in de verplichte hoes) of grove nalatigheid, verlies of diefstal, wordt steeds de reële kostprijs van de herstelling of vervanging aangerekend.\n- De school stelt een vervangtoestel ter beschikking gedurende de tijd van de herstelling.\n- De school is steeds het aanspreekpunt. Geen herstellingen op eigen initiatief."
+        },
+        {
+          "titel": "Huur of aankoop via Signpost",
+          "prijs": "",
+          "tekst": "Hier gelden de garantie- en servicevoorwaarden van Signpost zoals overeengekomen bij de bestelling via de Signpost-webshop.\nDeze voorwaarden zijn te raadplegen op https://byod-shop.signpost.eu/garantie\nDe school is in eerste instantie het aanspreekpunt, alhoewel je je ook zelf tot Signpost kan wenden."
+        },
+        {
+          "titel": "Eigen toestel",
+          "prijs": "",
+          "tekst": "Voor een eigen toestel ben je steeds zelf verantwoordelijk bij defecten of schade."
+        }
+      ],
+      "afbeelding": "images/digisprong-schade.png",
+      "alt": "Een laptop met een gebarsten scherm"
+    }
+  ]
+}

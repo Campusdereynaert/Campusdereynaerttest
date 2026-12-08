@@ -1,0 +1,79 @@
+{
+  "gezondheidsbeleid": {
+    "titel": "Gezondheidsbeleid",
+    "logo": "/images/logo-campus-geeft-gas.png",
+    "tekst": "Onze school heeft een doordacht gezondheidsbeleid uitgestippeld, onder begeleiding van een gezondheidscoach van de Vlaamse overheid. Door middel van een actieve en gezonde levensstijl willen we leerlingen en leerkrachten inspireren en motiveren om samen te groeien naar gezonde, positieve en veerkrachtige mensen.",
+    "voordelen": "Strategische voordelen van dit gezondheidsbeleid zijn dat iedereen zichzelf kan zijn, met goesting naar school kan komen en initiatief durft nemen.",
+    "themas_titel": "Onze werking stoelt op drie thema's",
+    "themas": [
+      {
+        "naam": "Beweging"
+      },
+      {
+        "naam": "Mentaal welbevinden"
+      },
+      {
+        "naam": "Gezonde dranken"
+      }
+    ],
+    "acties_titel": "Dit zijn enkele van onze acties",
+    "acties": [
+      {
+        "thema": "beweging",
+        "naam": "Keuzemodule Sport",
+        "uitleg": "In de tweede graad."
+      },
+      {
+        "thema": "beweging",
+        "naam": "Campus Bike Fix",
+        "uitleg": "Schooleigen fietsherstelplaats uitgebaat door leerlingen Mechanisch onderhoud."
+      },
+      {
+        "thema": "beweging",
+        "naam": "Urban Trail door het schoolgebouw",
+        "uitleg": "Terugkerende projectdag."
+      },
+      {
+        "thema": "mentaal",
+        "naam": "Deelname JEZ!",
+        "uitleg": "Jaarlijks."
+      },
+      {
+        "thema": "mentaal",
+        "naam": "Workshops aandachtstraining",
+        "uitleg": "Met een externe gastspreker."
+      },
+      {
+        "thema": "beweging",
+        "naam": "Deelname Applausdag Fietsersbond Tielt",
+        "uitleg": ""
+      },
+      {
+        "thema": "beweging",
+        "naam": "Deelname Breng je sportclub naar school",
+        "uitleg": ""
+      },
+      {
+        "thema": "mentaal",
+        "naam": "Challenge Day / Over de streep / Don't Hide inside",
+        "uitleg": "Met externe gastsprekers."
+      },
+      {
+        "thema": "mentaal",
+        "naam": "'t Hoekske",
+        "uitleg": "Een plaats op school, gebouwd door de leerlingen Hout, waar je even tot rust kan komen, een diepgaand gesprek kan voeren, een ruzie uitpraten of informatie bekomen over allerhande maatschappelijke thema's..."
+      },
+      {
+        "thema": "dranken",
+        "naam": "Deelname Wereldwaterdag / Bullshit Free Generation",
+        "uitleg": ""
+      },
+      {
+        "thema": "mentaal",
+        "naam": "Saved by the bell",
+        "uitleg": ""
+      }
+    ],
+    "slot": "... en nog veel meer!"
+  }
+}

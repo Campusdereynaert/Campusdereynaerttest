@@ -1,0 +1,237 @@
+{
+  "richtingen": [
+    {
+      "naam": "1A",
+      "graad": "eerste",
+      "voor_wie": "Leerlingen die breed willen proeven van alle vakken.",
+      "daarna": "Door naar het 2e jaar met een keuze uit het aanbod.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "2A",
+      "graad": "eerste",
+      "voor_wie": "Leerlingen die klaar zijn voor een verdere stap in de eerste graad.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "keuzeopties": "Latijn, STEM-wetenschappen, Maatschappij en welzijn, Moderne talen, Economie en organisatie"
+    },
+    {
+      "naam": "1B",
+      "graad": "eerste",
+      "voor_wie": "Leerlingen die extra tijd en begeleiding goed kunnen gebruiken. Ook hier ligt de lat hoog.",
+      "daarna": "Door naar het 2e jaar, met ruimte om later bij te sturen.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "2B",
+      "graad": "eerste",
+      "keuzeopties": "STEM-technieken, Maatschappij en welzijn",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "2B opstroom",
+      "graad": "eerste",
+      "keuzeopties": "STEM-technieken, Maatschappij en welzijn",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "Latijn (2de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Natuurwetenschappen (2de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Leerlingen die willen weten hoe dingen werken.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Humane wetenschappen (2de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Economische wetenschappen (2de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Latijn-wiskunde (3de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Latijn-moderne talen (3de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Wetenschappen-wiskunde (3de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Hogere studies, ook STEM-richtingen.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Humane wetenschappen (3de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Leerlingen die geïnteresseerd zijn in mensen en samenleving.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Economie-wiskunde (3de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Economie-moderne talen (3de graad)",
+      "graad": "doorstroom",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Bedrijf en organisatie (2de graad)",
+      "graad": "dubbele",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Maatschappij en welzijn (2de graad)",
+      "graad": "dubbele",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Bedrijfsorganisatie (3de graad)",
+      "graad": "dubbele",
+      "voor_wie": "Leerlingen die willen ondernemen, met een eigen mini-onderneming zoals Bloei! en X.pressive.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Gezondheidszorg (3de graad)",
+      "graad": "dubbele",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Hout (2de graad)",
+      "graad": "arbeidsmarkt",
+      "voor_wie": "Leerlingen die graag met hun handen werken en iets zichtbaars maken.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Elektriciteit (2de graad)",
+      "graad": "arbeidsmarkt",
+      "voor_wie": "Leerlingen die graag technisch werken en problemen oplossen.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Zorg en welzijn (2de graad)",
+      "graad": "arbeidsmarkt",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "2"
+    },
+    {
+      "naam": "Binnenschrijnwerk & interieur (3de graad)",
+      "graad": "arbeidsmarkt",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan de slag of duaal leren.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Preventief onderhoud machines en installaties (3de graad)",
+      "graad": "arbeidsmarkt",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan de slag of duaal leren.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "Basiszorg en ondersteuning (3de graad)",
+      "graad": "arbeidsmarkt",
+      "voor_wie": "Leerlingen die later in de zorg willen werken.",
+      "daarna": "Door naar het 7e jaar of aan de slag.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier.",
+      "deelgraad": "3"
+    },
+    {
+      "naam": "7e jaar Trappenmaker",
+      "graad": "zevende",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "7e jaar Elektromecanicien",
+      "graad": "zevende",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "7e jaar Voorbereiding hoger onderwijs na OK3",
+      "graad": "zevende",
+      "voor_wie": "Aan te vullen door de school.",
+      "daarna": "Aan te vullen door de school.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "7e jaar Duaal Kinderbegeleider",
+      "graad": "zevende",
+      "voor_wie": "Leerlingen die met kinderen willen werken en duaal willen leren.",
+      "daarna": "Werken als kinderbegeleider. Sinds schooljaar 2025-2026 een duale richting.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    },
+    {
+      "naam": "7e jaar Duaal Verzorgende/zorgkundige",
+      "graad": "zevende",
+      "voor_wie": "Leerlingen die duaal willen leren in de zorg.",
+      "daarna": "Werken als zorgkundige. Sinds schooljaar 2025-2026 een duale richting.",
+      "citaat": "Leerlingcitaat met naam en klas komt hier."
+    }
+  ]
+}

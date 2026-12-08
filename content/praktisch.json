@@ -1,0 +1,53 @@
+{
+  "s01": {
+    "t01": "Salto Humano",
+    "t02": "Praktisch"
+  },
+  "s02": {
+    "t01": "Praktisch",
+    "t02": "Schooluren",
+    "t03": "<strong>8.30 u.</strong> start van de lessen",
+    "t04": "<strong>12.00 u. tot 12.50 u.</strong> middagpauze",
+    "t05": "<strong>16.20 u.</strong> einde van de lessen",
+    "t06": "<strong>Tot 17.10 u.</strong> vrijblijvende avondstudie",
+    "t07": "Alle schooluren, ook op woensdag",
+    "l01": "https://www.campusdereynaert.be/schooluren",
+    "t08": "Schoolreglement",
+    "t09": "Alle afspraken voor leerlingen en ouders, op één plek.",
+    "t10": "Lees het schoolreglement",
+    "l02": "https://schoolreglement.g-o.be/r/24_42762-1/?year=2026",
+    "t11": "Kalender",
+    "t12": "Vakanties, vrije dagen en schoolactiviteiten. Binnenkort: 17 december oudercontact en winterbar, 18 december winterontbijt. Opendeurdag op 2 mei 2027.",
+    "t13": "Bekijk de kalender",
+    "l03": "https://www.campusdereynaert.be/praktisch/kalender",
+    "t14": "Maaltijden",
+    "t15": "<strong>Warme maaltijd</strong> van AGAPE, met een wekelijks wisselend menu en een vegetarische keuze",
+    "t16": "<strong>Broodjes</strong> vers van Crazyfood, bestellen kan tot 8.30 u. dezelfde dag",
+    "t17": "<strong>Slaatjesbar</strong> elke middag open",
+    "t18": "<strong>Eigen lunch</strong> mag, in het schoolrestaurant",
+    "t19": "Bestellen via Smartschool of via <a href=\"https://sgr24.mynetpay.be\" rel=\"noopener\" target=\"_blank\">sgr24.mynetpay.be</a>. <a href=\"https://www.campusdereynaert.be/praktisch/maaltijden\" rel=\"noopener\" target=\"_blank\">Meer over de maaltijden</a>",
+    "t20": "Bereikbaarheid",
+    "t21": "We liggen aan het station van Tielt en zijn op wandelafstand bereikbaar. Stationstraat 67, 8700 Tielt.",
+    "t22": "<a href=\"https://www.google.com/maps/search/?api=1&amp;query=Stationstraat+67+8700+Tielt\" rel=\"noopener\" target=\"_blank\">Bekijk de route op de kaart</a> en <a href=\"https://www.campusdereynaert.be/praktisch/bereikbaarheid\" rel=\"noopener\" target=\"_blank\">lees alles over bereikbaarheid</a>.",
+    "t23": "Trein",
+    "t24": "Uitstappen en binnen enkele minuten te voet bij de school.",
+    "t25": "Bus",
+    "t26": "Plan je rit met de <a href=\"https://www.delijn.be/nl/routeplanner/?aankomst=Campus+de+Reynaert&amp;aankomstLt=50.9924&amp;aankomstLn=3.32732&amp;aankomstId=aGVyZTpwZHM6cGxhY2U6MDU2OGx4eDUtODVkYzhiYWEzODgxMGQ0YjhlMTM1MWUxMDRjOGYzYzU_&amp;aankomstType=AutosuggestEntity&amp;aankomstLocatieType=place&amp;aankomstAdres=Stationstraat+67%2C+8700+Tielt%2C+Belgi%C3%AB\" rel=\"noopener\" target=\"_blank\">routeplanner van De Lijn</a>: de school staat al ingevuld als bestemming. Lijnnummers en haltes volgen.",
+    "t27": "Fiets",
+    "t28": "Tielt is goed bereikbaar met de fiets. <a href=\"https://www.google.com/maps/place/Campus+De+Reynaert\" rel=\"noopener\" target=\"_blank\">Plan je fietsroute in Google Maps</a>.",
+    "t29": "Auto",
+    "t30": "<a href=\"https://www.google.com/maps/place/Campus+De+Reynaert\" rel=\"noopener\" target=\"_blank\">Plan je autoroute in Google Maps</a>."
+  },
+  "s03": {
+    "t01": "Dit interesseert je misschien ook",
+    "t02": "Kom kijken en inschrijven",
+    "t03": "Opendeurdag op 2 mei 2027.",
+    "t04": "Bekijk",
+    "t05": "Contact",
+    "t06": "Stel je vraag of plan een bezoek.",
+    "t07": "Bekijk",
+    "t08": "Salto Humano of Park Uniek?",
+    "t09": "Zo verschillen we.",
+    "t10": "Bekijk"
+  }
+}

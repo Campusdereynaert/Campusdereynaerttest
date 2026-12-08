@@ -1,0 +1,20 @@
+{
+  "titel": "Openleerklas",
+  "ondertitel": "Zelfstandig werken, met hulp dichtbij",
+  "intro": "In de openleerklas begeleiden we onze leerlingen bij het zelfstandig maken van taken, toetsen en opdrachten.",
+  "blokken": [
+    {
+      "titel": "Taal- en STEM-dokter",
+      "tekst": "Een taal- en STEM-dokter zijn aanwezig om hulp aan te bieden indien het verwerken van leerstof moeilijker verloopt."
+    },
+    {
+      "titel": "Opvolging van de planning",
+      "tekst": "Daarnaast volgen deze taal- en STEM-dokter ook de planning van de toetsen en taken van de leerlingen op. Deze planning wordt opgemaakt onder begeleiding tijdens Ready Set Go (klassenuurtje)."
+    },
+    {
+      "titel": "Extra bijsturing",
+      "tekst": "Wie nood heeft aan extra bijsturing, kan deze krijgen. Struikelen leerlingen over leerstofonderdelen, dan kan dit verholpen worden in de openleerklas."
+    }
+  ],
+  "ict": "Bij het begin van elk semester scherpen we eveneens de ICT-skills van onze leerlingen aan door hen ICT-workshops aan te bieden."
+}

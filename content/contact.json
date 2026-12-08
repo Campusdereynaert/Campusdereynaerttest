@@ -1,0 +1,50 @@
+{
+  "s01": {
+    "t01": "Salto Humano",
+    "t02": "Contact"
+  },
+  "s02": {
+    "t01": "Contact",
+    "t02": "<strong>Salto Humano, GO! Campus de Reynaert</strong><br/>Stationstraat 67<br/>8700 Tielt",
+    "t03": "Telefoon: <a href=\"tel:+3251426363\">051 42 63 63</a><br/>E-mail: <a href=\"mailto:info@campusdereynaert.be\">info@campusdereynaert.be</a>",
+    "t04": "Wil je eerst een gesprek of een rondleiding? Laat het ons weten, we plannen graag iets in.",
+    "t05": "Stuur ons een bericht",
+    "t06": "Naam",
+    "t07": "E-mailadres",
+    "t08": "Hoe heb je ons leren kennen?",
+    "t09": "Je vraag",
+    "t10": "Verstuur"
+  },
+  "s03": {
+    "t01": "Wie is wie?",
+    "t02": "Het team waarmee je contact hebt.",
+    "t03": "Directie",
+    "t04": "Kristof Lannoo",
+    "t05": "Directeur",
+    "t06": "Park Uniek",
+    "t07": "Celine D'huyvetter",
+    "t08": "Coördinator Park Uniek",
+    "t09": "Eerste graad",
+    "t10": "Ilse Marijsse",
+    "t11": "Graadcoördinator",
+    "t12": "Tweede graad",
+    "t13": "Jens Amelinck",
+    "t14": "Graadcoördinator",
+    "t15": "Derde graad",
+    "t16": "Mohan Thielen",
+    "t17": "Graadcoördinator",
+    "t18": "Je bereikt het team via <a href=\"mailto:info@campusdereynaert.be\">info@campusdereynaert.be</a> of op <a href=\"tel:+3251426363\">051 42 63 63</a>."
+  },
+  "s04": {
+    "t01": "Dit interesseert je misschien ook",
+    "t02": "Praktisch",
+    "t03": "Schooluren, kalender en bereikbaarheid.",
+    "t04": "Bekijk",
+    "t05": "Kom kijken en inschrijven",
+    "t06": "Opendeurdag op 2 mei 2027.",
+    "t07": "Bekijk",
+    "t08": "Nieuws uit de school",
+    "t09": "Wat er onlangs gebeurde.",
+    "t10": "Bekijk"
+  }
+}

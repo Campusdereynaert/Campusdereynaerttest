@@ -1,0 +1,30 @@
+{
+  "titel": "GWP – Geïntegreerde Werkperiode",
+  "ondertitel": "Leren, ontdekken en beleven buiten de klas!",
+  "intro": "Tijdens de geïntegreerde werkperiode (GWP) brengen leerlingen de leerstof in de praktijk en ontdekken ze nieuwe omgevingen. Cultuur, geschiedenis, sport en samenwerking staan centraal. Zo leren ze op een actieve en ervaringsgerichte manier, ook buiten de schoolmuren.",
+  "ritme": "De GWP wordt tweejaarlijks georganiseerd en biedt elke graad een eigen, unieke ervaring.",
+  "graden": [
+    {
+      "graad": "1ste graad",
+      "bestemming": "België",
+      "tekst": "Drie dagen op ontdekking in eigen land! De leerlingen trekken naar een Belgische stad. Daar verkennen ze historische plekken, gaan ze creatief aan de slag en komen ze samen in beweging tijdens sportieve activiteiten. Zo leren ze de stad én elkaar beter kennen.",
+      "foto": "/images/gwp-1ste-graad.jpg",
+      "alt": "Leerlingen van de eerste graad bij een grote liggende raket"
+    },
+    {
+      "graad": "2de graad",
+      "bestemming": "Nederland",
+      "tekst": "De leerlingen trekken naar Nederland voor een gevarieerde ontdekkingstocht. Ze maken kennis met de cultuur en geschiedenis, verkennen bijzondere locaties en beleven samen een leerrijke uitstap.",
+      "foto": "/images/gwp-2de-graad.jpg",
+      "alt": "Leerlingen van de tweede graad bij het monument op de Dam in Amsterdam"
+    },
+    {
+      "graad": "3de graad",
+      "bestemming": "Keuze uit verschillende bestemmingen",
+      "tekst": "De leerlingen van de derde graad kunnen kiezen uit verschillende mogelijke bestemmingen, afgestemd op hun interesses en voorkeuren. Elke bestemming biedt kansen om nieuwe culturen te ontdekken, ervaringen op te doen en samen onvergetelijke herinneringen te maken.",
+      "foto": "/images/gwp-3de-graad.jpg",
+      "alt": "Leerlingen van de derde graad op de Karelsbrug in Praag"
+    }
+  ],
+  "slot": "Een GWP is meer dan een schoolreis: het is samen leren, grenzen verleggen en de wereld ontdekken!"
+}

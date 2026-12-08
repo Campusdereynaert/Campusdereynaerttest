@@ -1,0 +1,30 @@
+{
+  "links": {
+    "smartschool": "https://pu-sh.smartschool.be",
+    "parkuniek": "https://www.parkuniek.be",
+    "voorinschrijven": "https://inschrijvingen.pu-sh.be/?school=sh",
+    "facebook": "https://www.facebook.com/campusdereynaertsaltohumano",
+    "pufacebook": "https://www.facebook.com/profile.php?id=61582712142898",
+    "puinstagram": "https://www.instagram.com/parkuniek/",
+    "instagram": "https://www.instagram.com/campus_de_reynaert/",
+    "tiktok": "https://www.tiktok.com/@campusdereynaert"
+  },
+  "paginatitels": {
+    "start": "GO! Campus de Reynaert Tielt | Salto Humano en Park Uniek",
+    "home": "Salto Humano Tielt, secundaire school GO! Campus de Reynaert",
+    "zo-leer-je": "Zo leer je bij ons",
+    "studieaanbod": "Studieaanbod",
+    "praktisch": "Praktisch",
+    "inschrijven": "Inschrijven",
+    "contact": "Contact",
+    "verhalen": "Verhalen uit onze school",
+    "nieuws": "Nieuws uit de school",
+    "keuzehulp": "Salto Humano of Park Uniek?",
+    "pu-home": "Park Uniek Tielt, Freinetschool GO! Campus de Reynaert",
+    "pu-freinet": "Onze aanpak",
+    "pu-toolbox": "Onze toolbox",
+    "pu-praktisch": "Praktisch",
+    "pu-kom-kijken": "Kom kijken",
+    "pu-contact": "Contact"
+  }
+}

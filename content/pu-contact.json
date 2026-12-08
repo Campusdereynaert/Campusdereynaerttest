@@ -1,0 +1,40 @@
+{
+  "s01": {
+    "t01": "Park Uniek",
+    "t02": "Contact"
+  },
+  "s02": {
+    "t01": "Contact",
+    "t02": "<strong>Park Uniek, GO! Campus de Reynaert</strong><br/>Wittestraat 48<br/>8700 Tielt",
+    "t03": "Telefoon: <a href=\"tel:+3251426367\">051 42 63 67</a><br/>E-mail: <a href=\"mailto:info@parkuniek.be\">info@parkuniek.be</a>",
+    "t04": "Volg ons op <a data-soc=\"pufacebook\" href=\"#\" rel=\"noopener\" target=\"_blank\">Facebook</a> en <a data-soc=\"puinstagram\" href=\"#\" rel=\"noopener\" target=\"_blank\">Instagram</a>.",
+    "t05": "Wil je eerst een gesprek of een rondleiding? Laat het ons weten, we plannen graag iets in.",
+    "t06": "Stuur ons een bericht",
+    "t07": "Naam",
+    "t08": "E-mailadres",
+    "t09": "Je vraag",
+    "t10": "Verstuur"
+  },
+  "s03": {
+    "t01": "Wie is wie?",
+    "t02": "Directie",
+    "t03": "Kristof Lannoo",
+    "t04": "Directeur GO! Campus de Reynaert",
+    "t05": "Park Uniek",
+    "t06": "Celine D'huyvetter",
+    "t07": "Coördinator Park Uniek",
+    "t08": "Vul hier de andere teamleden van Park Uniek aan."
+  },
+  "s04": {
+    "t01": "Dit interesseert je misschien ook",
+    "t02": "Praktisch",
+    "t03": "Kalender, Parknieuws en boekenlijsten.",
+    "t04": "Bekijk",
+    "t05": "Kom kijken",
+    "t06": "Infomoment of rondleiding.",
+    "t07": "Bekijk",
+    "t08": "Onze toolbox",
+    "t09": "Negen werkvormen die het verschil maken.",
+    "t10": "Bekijk"
+  }
+}
