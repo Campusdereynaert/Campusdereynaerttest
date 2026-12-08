@@ -59,3 +59,4 @@ De formulieren werken via Netlify Forms. Eenmalig instellen in Netlify:
 4. Verstuur met elk formulier een testbericht op de echte website.
 
 In het voorbeeldbestand kunnen de formulieren niets verzenden.
+
