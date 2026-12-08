@@ -1,0 +1,9 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: pages
+    label: Pages
+    type: collection
+    path: content
+    operations: false
