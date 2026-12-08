@@ -1,9 +1,14 @@
 media:
   input: images
   output: /images
+
 content:
   - name: pages
     label: Pages
     type: collection
     path: content
-    operations: false
+    format: json
+  - name: documenten
+    label: Documenten
+    type: collection
+    path: documenten
